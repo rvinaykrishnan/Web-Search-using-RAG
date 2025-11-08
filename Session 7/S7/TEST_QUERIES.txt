@@ -1,0 +1,28 @@
+# 6 Demo Queries to Test via agent.py
+
+Copy and paste each query when prompted by agent.py:
+
+## Query 1: MNRE - Solar Energy Installed Capacity
+What is India's current solar energy installed capacity?
+Expected: 127.33 GW
+
+## Query 2: SECI - Solar Project Tender Capacity
+What is the capacity of SECI solar project tenders?
+Expected: 500 MW
+
+## Query 3: IREDA - Renewable Energy Project Financing
+What is IREDA's renewable energy project financing capacity?
+Expected: 27.52 GW
+
+## Query 4: CEA - Reports
+What reports does the Central Electricity Authority publish?
+Expected: Generation Report
+
+## Query 5: NIWE - Wind Energy Resource Assessment
+What is NIWE's role in wind energy resource assessment?
+Expected: Wind Resource Assessment
+
+## Query 6: Energy News - Latest Solar Development
+What is the latest solar energy capacity development in India?
+Expected: Any capacity value (GW or MW)
+

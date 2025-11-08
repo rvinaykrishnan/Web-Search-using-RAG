@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Web Search - Indexed Webpages</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 RAG Web Search</h1>
+            <p class="subtitle">Search through automatically indexed webpages</p>
+            <div class="stats" id="stats">
+                <span>Loading stats...</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="queryInput" 
+                        placeholder="Enter your query about renewable energy in India..."
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn">Search</button>
+                </div>
+            </div>
+
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <div class="answer-box" id="answerBox">
+                    <h3>Answer:</h3>
+                    <div class="answer-text" id="answerText"></div>
+                    <div class="answer-source">
+                        <span>Source: </span>
+                        <a href="#" id="sourceLink" target="_blank" class="source-link">Click to view source</a>
+                    </div>
+                </div>
+
+                <div class="sources-box">
+                    <h3>Sources:</h3>
+                    <div id="sourcesList"></div>
+                </div>
+            </div>
+
+            <div class="error-section" id="errorSection" style="display: none;">
+                <div class="error-box" id="errorBox">
+                    <h3>Error:</h3>
+                    <div class="error-text" id="errorText"></div>
+                </div>
+            </div>
+
+            <div class="loading" id="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Searching indexed webpages...</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>All results are based on indexed webpages only. No web search is performed.</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

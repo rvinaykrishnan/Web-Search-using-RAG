@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            width: 300px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+        }
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .status.indexing {
+            background: #fff3cd;
+            color: #856404;
+        }
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+        }
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        .info {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h3>RAG Webpage Indexer</h3>
+    <div id="status" class="status">Ready to index</div>
+    <div class="info">
+        Pages are automatically indexed as you browse. Visit any webpage to index it.
+    </div>
+    <button id="openApp">Open RAG Search</button>
+    <button id="checkStatus">Check Indexing Status</button>
+    <div id="lastIndexed" class="info" style="margin-top: 10px;"></div>
+</body>
+<script src="popup.js"></script>
+</html>

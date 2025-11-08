@@ -1,0 +1,21 @@
+{
+  "https://mnre.gov.in/en/physical-progress/": "b264a8fb01d7303064237fc81689dcdf",
+  "https://www.seci.co.in/tenders": "984515d5082bc21a9a23c0e2865d77d1",
+  "https://www.ireda.in/project-financing": "ec64572ba8d40ad26e731694108c11f6",
+  "https://niwe.res.in/": "985cd7f1d0206066a32a5b3fc3c23cbe",
+  "https://www.mercomindia.com/": "5a892712fd6155b6245c15196605295f",
+  "https://energy.economictimes.indiatimes.com/": "8eac5411d2493aeeb939da395fe8deb0",
+  "https://mnre.gov.in/en/": "f38acd635d55e4e86b6f36dadc33352f",
+  "https://cea.nic.in/": "f92eb3ce7d292e432564220fd098b6bc",
+  "https://cea.nic.in/reports/": "069da2aabb86b6d86c3373fce33009bf",
+  "http://localhost:5001/api/proxy?url=https%3A%2F%2Fmnre.gov.in%2Fen%2Fphysical-progress%2F&answer=127.33%20GW": "083294b3f5f6b2493123e649de46fcf6",
+  "http://localhost:5001/api/proxy?url=https%3A%2F%2Fmnre.gov.in%2Fen%2Fphysical-progress%2F&answer=53123.80%20MW": "083294b3f5f6b2493123e649de46fcf6",
+  "http://localhost:5001/api/proxy?url=https%3A%2F%2Fwww.seci.co.in%2Ftenders&answer=500%20MW": "f7baed45f2a32ab974edf60dc5d1605d",
+  "http://localhost:5001/api/proxy?url=https%3A%2F%2Fwww.ireda.in%2Fproject-financing&answer=27.52%20GW": "b1a0472f66d1e1369317b1ff63e2782f",
+  "https://cea.nic.in/reports/?lang=en": "67c501f94528a4bb4795539bff4b9a3c",
+  "http://localhost:5001/api/proxy?url=https%3A%2F%2Fniwe.res.in%2F&answer=Wind%20Resource%20Assessment": "99725e5411ef51f93eac6eb0bfd273e2",
+  "http://localhost:5001/api/proxy?url=https%3A%2F%2Fcea.nic.in%2Freports%2F&answer=Generation%20Report": "3cd447179d3ee73c18602e17c9871bf2",
+  "http://localhost:5001/api/proxy?url=http%3A%2F%2Flocalhost%3A5001%2Fapi%2Fproxy%3Furl%3Dhttps%253A%252F%252Fwww.seci.co.in%252Ftenders%26answer%3D500%2520MW&answer=500%20MW": "1a2ab7bed98a19607ebba66f66861825",
+  "http://localhost:5001/api/proxy?url=https%3A%2F%2Fcea.nic.in%2Freports%2F&answer=Executive%20Summary%20Report": "3cd447179d3ee73c18602e17c9871bf2",
+  "https://cea.nic.in/%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a5%8b%e0%a4%b0%e0%a5%8d%e0%a4%9f/": "3cd447179d3ee73c18602e17c9871bf2"
+}
